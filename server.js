@@ -5,14 +5,13 @@ const booksRouter = require("./routes/books")
 
 const app = express()
 app.use(express.json())
-
 app.use("/books", booksRouter)
 
 app.get("/", (req, res) => {
     res.send("Library API is running")
 })
 
-const PORT = process.env.PORT || 4000
+const  PORT = process.env.PORT 
 
 connectDb().then(() => {
     app.listen(PORT, () => {
