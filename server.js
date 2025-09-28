@@ -1,6 +1,6 @@
 require("dotenv").config()
 const express = require("express")
-const connectDb = require("./db")
+const connectDb = require("./database/db")
 const booksRouter = require("./routes/books")
 
 const app = express()
